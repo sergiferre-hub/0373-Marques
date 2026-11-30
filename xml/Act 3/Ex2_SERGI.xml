@@ -19,6 +19,36 @@
         </Web>
     </Front_end>
 
+    <Back_end id="Dev2">
+        <Java id="be1">
+            <Persona id="per3">
+                <DNI>23456789C</DNI>
+                <NOM>Laia Serra</NOM>
+                <E-MAIL>laia@exemple.cat</E-MAIL>
+                <TELEFON>600778899</TELEFON>
+            </Persona>
+        </Java>
+    </Back_end>
+
+    <Data_base id="DB1">
+        <Oracle id="db1">
+            <Persona id="per4">
+                <DNI>34567890D</DNI>
+                <NOM>Pau Roca</NOM>
+                <E-MAIL>pau@exemple.cat</E-MAIL>
+                <TELEFON>611223344</TELEFON>
+            </Persona>
+        </Oracle>
+        <FireBase id="db2">
+            <Persona id="per5">
+                <DNI>45678901E</DNI>
+                <NOM>Clara Pons</NOM>
+                <E-MAIL>clara@exemple.cat</E-MAIL>
+                <TELEFON>622334455</TELEFON>
+            </Persona>
+        </FireBase>
+    </Data_base>
+
     <Maintenance id="Adm1">
         <PC_team id="m1">
             <IA id="ia1">
@@ -26,12 +56,42 @@
                 <NOM>BotSuport</NOM>
                 <RUNNING_TIME>120h</RUNNING_TIME>
                 <Persona id="per6" lang="en">
-                    <DNI>11223344C</DNI>
+                    <DNI>11223344F</DNI>
                     <NOM>John Doe</NOM>
                     <E-MAIL>john@exemple.com</E-MAIL>
-                    <TELEFON>611223344</TELEFON>
+                    <TELEFON>633445566</TELEFON>
                 </Persona>
             </IA>
         </PC_team>
+
+        <Administration id="Office1">
+            <Legal_team id="a1">
+                <Persona id="per7">
+                    <DNI>56789012G</DNI>
+                    <NOM>Marta Soler</NOM>
+                    <E-MAIL>marta@exemple.cat</E-MAIL>
+                    <TELEFON>644556677</TELEFON>
+                </Persona>
+            </Legal_team>
+        </Administration>
+
+        <Commerce id="Office2">
+            <Internal id="c1">
+                <Persona id="per8" lang="en">
+                    <DNI>67890123H</DNI>
+                    <NOM>Sarah Smith</NOM>
+                    <E-MAIL>sarah@exemple.com</E-MAIL>
+                    <TELEFON>655667788</TELEFON>
+                </Persona>
+            </Internal>
+            <External id="c2">
+                <Persona id="per9">
+                    <DNI>78901234J</DNI>
+                    <NOM>Jordi Ferrer</NOM>
+                    <E-MAIL>jordi@exemple.cat</E-MAIL>
+                    <TELEFON>666778899</TELEFON>
+                </Persona>
+            </External>
+        </Commerce>
     </Maintenance>
 </DevAppMobile>
