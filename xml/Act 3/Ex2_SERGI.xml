@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevAppMobile>
+    <Front_end id="Dev1">
+        <Mobile id="fe1">
+            <Persona id="per1">
+                <DNI>12345678A</DNI>
+                <NOM>Anna Puig</NOM>
+                <E-MAIL>anna@exemple.cat</E-MAIL>
+                <TELEFON>600112233</TELEFON>
+            </Persona>
+        </Mobile>
+        <Web id="fe2">
+            <Persona id="per2">
+                <DNI>87654321B</DNI>
+                <NOM>Marc Vila</NOM>
+                <E-MAIL>marc@exemple.cat</E-MAIL>
+                <TELEFON>600445566</TELEFON>
+            </Persona>
+        </Web>
+    </Front_end>
+
+    <Maintenance id="Adm1">
+        <PC_team id="m1">
+            <IA id="ia1">
+                <PID>4092</PID>
+                <NOM>BotSuport</NOM>
+                <RUNNING_TIME>120h</RUNNING_TIME>
+                <Persona id="per6" lang="en">
+                    <DNI>11223344C</DNI>
+                    <NOM>John Doe</NOM>
+                    <E-MAIL>john@exemple.com</E-MAIL>
+                    <TELEFON>611223344</TELEFON>
+                </Persona>
+            </IA>
+        </PC_team>
+    </Maintenance>
+</DevAppMobile>
