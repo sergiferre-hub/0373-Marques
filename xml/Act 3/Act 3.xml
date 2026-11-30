@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercisi A -->
+
+<esportistes>
+    <esportista>
+        <esport>Atletisme</esport>
+        <nom>Jesse Owens</nom>
+    </esportista>
+    <esportista>
+        <esport>Natació</esport>
+        <nom>Mark Spitz</nom>
+    </esportista>
+</esportistes>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercisi B -->
+<pelicules>
+    <peli>
+        <titol> Amb faldes i a lo loco</titol>
+        <director> Billy Wilder</director>
+    </peli>
+    <peli>
+        <titol> Sopa de goig</titol>
+        <director> Leo McCarey</director>
+    </peli>
+    <autor>barto</autor>
+</pelicules>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercisi C -->
+<text>
+    <Titol> XML exercicis diversos</Titol>
+    <paragraf> El <abreviatura>XML</abreviatura> defineix com crear llenguatges de marques.</paragraf>
+    <paragraf> Les marques s'afegeixen a un document de text per afegir informació. </paragraf>
+    <url>http://www.example.org</url>
+</text>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercisi D -->
+<geografia mundial>
+    <paissos>
+        <pais>Irlanda</pais>
+        <continent>Europa</continent>
+        <capital>Dublin</capital>
+    </paissos>
+</geografia mundial>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercici E -->
+<programes>
+    <programa>
+        <nom>Firefox</nom>
+        <llicencia>GPL, MPL</llicencia>
+    </programa>
+    <programa>
+        <nom>LibreOffice</nom>
+        <llicencia>LGPL</llicencia>
+    </programa>
+    <programa>
+        <nom>Inkscape</nom>
+        <llicencia>GPL</llicencia>
+    </programa>
+</programes>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercici F -->
+<mundials-de-futbol>
+    <mundial>
+        <pais>Espanya</pais>
+        <any>1982</any>
+    </mundial>
+</mundials-de-futbol>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercici G -->
+<mitjans-de-transport>
+    <bicicleta>
+        <velocitat>100km/h</velocitat>
+    </bicicleta>
+    <patinet>
+        <velocitat>50km/h</velocitat>
+    </patinet>
+</mitjans-de-transport>
