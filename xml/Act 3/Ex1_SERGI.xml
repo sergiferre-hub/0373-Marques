@@ -38,11 +38,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Exercisi D -->
 <geografia mundial>
-    <paissos>
-        <pais>Irlanda</pais>
+    <pais>
+        <nom>Irlanda</nom>
         <continent>Europa</continent>
         <capital>Dublin</capital>
-    </paissos>
+    </pais>
 </geografia mundial>
 
 <?xml version="1.0" encoding="UTF-8"?>
